@@ -29,6 +29,12 @@ Install a few named design skills. Do not bulk-install a registry.
 
 Safety and the 5–7 doctrine: [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills/blob/main/docs/QUALITY-AND-SAFETY.md).
 
+<!-- door:start -->
+
+> **Should design be the first evaluated pack?** This list stays free. We are testing a paid tier of skills that arrive with their eval suite and the run output, so you can see where each one fails before you install it. If you would pay for design skills delivered that way, [join the list and say which skill should go first](https://www.frankx.ai/waitlist?intent=design-agent-skills&utm_source=github&utm_medium=readme&utm_campaign=awesome-design-agent-skills). Two steps, every question skippable. No price is set and nothing is for sale yet.
+
+<!-- door:end -->
+
 ## Start with the ranked stack
 
 ![Brand and design-agent stack](./assets/world-class-design-stack.svg)
