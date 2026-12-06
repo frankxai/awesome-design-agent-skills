@@ -30,3 +30,4 @@ Verified 2026-08-20. **The 2026 finding that matters most:** harness choice incr
 - **Claude Code — the richest total design surface** once official skills + plugins + the universal packs + MCP servers are combined. See [claude-code.md](./claude-code.md).
 
 **Default 2026 install for any harness:** AGENTS.md at repo root → `npx skills add` ui-ux-pro-max + taste-skill + impeccable + emilkowalski/skills → Figma Dev Mode MCP if design files exist → the harness's native image engine for assets (gpt-image-2 / Nano Banana 2 / Grok Imagine) → a browser-QA loop (gstack, Playwright MCP, or chrome-devtools-mcp) to close verification.
+| [klingai-tech/skills](https://github.com/klingai-tech/skills) | 2 (`12.1k` skills.sh installs) | Claude Code, Cursor, Codex, Antigravity, OpenClaw, PI | First-party image/video prompt planning, `Element` brand/subject consistency, and hosted OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) |
