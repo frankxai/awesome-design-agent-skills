@@ -66,7 +66,7 @@ npx skills add frankxai/claude-skills-library --skill cinematic-refero-webdesign
 
 **Best for:** exposing client-side WebMCP (`modelContext`) tools to AI browsers safely; the rubric targets the current draft's `document.modelContext`.
 
-- Enforces strict JSON Schema + Zod `.strict()` runtime parsing, component-unmount `unregisterTool` cleanup, JWT/cookie output redaction, untrusted-data taint tagging against indirect prompt injection, and `requestUserInteraction` human gates.
+- Enforces strict JSON Schema + Zod `.strict()` runtime parsing, `AbortSignal` (`{ signal: controller.signal }`) lifecycle teardown passed to `registerTool` (noting `unregisterTool` only as a legacy pre-draft shim fallback), JWT/cookie output redaction, untrusted-data taint tagging against indirect prompt injection, and an application-owned confirmation UI gate before executing state-mutating or sensitive actions per the [W3C `document.modelContext` draft](https://webmachinelearning.github.io/webmcp/#api).
 
 ## Evaluation companion
 
