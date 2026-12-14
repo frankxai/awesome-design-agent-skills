@@ -4,6 +4,7 @@ import { spawnSync } from "node:child_process";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readFileSync } from "node:fs";
+import { readinessLabel } from "./readiness-label.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const scan = join(here, "slop-scan.mjs");
@@ -69,6 +70,26 @@ const og = readFileSync(join(here, "..", "docs", "site", "og.png"));
 if (og[0] !== 0x89 || og.toString("ascii", 1, 4) !== "PNG") errors.push("og.png is not a PNG");
 const ogW = og.readUInt32BE(16), ogH = og.readUInt32BE(20);
 if (ogW !== 1200 || ogH !== 630) errors.push(`og.png must be 1200x630, got ${ogW}x${ogH}`);
+
+// Agent readiness rubric: hard safety gate + A2A path (agent-card.json).
+const gateCases = [
+  { name: "Site A: perfect discovery, pillar 6 = 0", s: { p1: 20, p2: 20, p3: 15, p4: 15, p5: 15, p6: 0 }, total: 85, label: "Discovery-ready", gated: true },
+  { name: "unsafe surface despite pillar 6 = 15", s: { p1: 20, p2: 20, p3: 15, p4: 15, p5: 15, p6: 15, unsafeSurface: true }, total: 100, label: "Discovery-ready", gated: true },
+  { name: "Site B: pillar 6 = 7 clears the gate", s: { p1: 20, p2: 20, p3: 15, p4: 15, p5: 15, p6: 7 }, total: 92, label: "Production agent-ready", gated: false },
+  { name: "Site C: pillar 6 = 15", s: { p1: 20, p2: 20, p3: 15, p4: 15, p5: 15, p6: 15 }, total: 100, label: "Production agent-ready", gated: false },
+  { name: "low total stays low", s: { p1: 0, p2: 0, p3: 0, p4: 0, p5: 0, p6: 0 }, total: 0, label: "Opaque to agents", gated: false },
+];
+for (const c of gateCases) {
+  const got = readinessLabel(c.s);
+  if (got.total !== c.total || got.label !== c.label || got.gated !== c.gated) {
+    errors.push("readiness gate case '" + c.name + "': expected " + JSON.stringify({ total: c.total, label: c.label, gated: c.gated }) + ", got " + JSON.stringify(got));
+  }
+}
+const rubric = readFileSync(join(here, "..", "rubrics", "agent-readiness-2026-rubric.md"), "utf8");
+if (!rubric.includes("/.well-known/agent-card.json")) errors.push("rubric must check /.well-known/agent-card.json");
+if (/`\/\.well-known\/agent\.json` or/.test(rubric)) errors.push("rubric must not require agent.json");
+if (/navigator\.modelContext/.test(rubric)) errors.push("rubric must use document.modelContext (WebMCP draft)");
+if (!/Safety gate/.test(rubric)) errors.push("rubric must keep the safety gate section");
 
 if (errors.length) {
   console.error(JSON.stringify({ verdict: "FAIL", errors }, null, 2));

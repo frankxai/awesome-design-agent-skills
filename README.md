@@ -48,6 +48,8 @@ proof.
 - **[Best brand system skills](./rankings/best-brand-system-skills.md)** — strategy, identity, tokens, and governance.
 - **[Best motion skills](./rankings/best-motion-skills.md)** — interaction and motion craft.
 - **[Best design audit skills](./rankings/best-design-audit-skills.md)** — deterministic and human review.
+- **[Best agentic webdesign and readiness skills](./rankings/agentic-web-readiness.md)** — `llms.txt`, RFC 9727 `api-catalog`, `shadcn` Registry v2, headless UI SDK bridges, guarded WebMCP browser tools, and Refero reference locks.
+- **[Best agentic funnel architecture skills](./rankings/agentic-funnel-architecture.md)** — AEO/GEO entity graphs, ungated `AGENT-READY-KIT` diagnostics, progressive `DemandSignal` waitlists, Polar/Whop BYOK commerce, and autonomous brand org ops.
 - **[Ultimate loops](./rankings/ultimate-loops.md)** — how to compose the tools without losing authority.
 
 ## Cross-harness registry (2026-08)
@@ -85,7 +87,16 @@ The headline finding: the three biggest **this-repo** design skills (ui-ux-pro-m
 
 > [!TIP]
 > New to agent skills? Start with the [Getting Started Guide](./GETTING_STARTED.md),
-> then use the [anti-slop rubric](./rubrics/anti-slop-rubric.md) on a rendered result.
+> then use the [anti-slop rubric](./rubrics/anti-slop-rubric.md) and the 0-100 [agent readiness 2026 rubric](./rubrics/agent-readiness-2026-rubric.md) on a rendered result.
+
+## Agentic webdesign and funnel skills (`npx skills add`)
+
+Ten evaluated skills in [`frankxai/claude-skills-library`](https://github.com/frankxai/claude-skills-library) pair reference-locked frontend craft with machine-verifiable discovery and honest conversion engineering (`npx skills add frankxai/claude-skills-library`):
+
+| Suite | Skills (`--skill <name>`) | Rubric & ranking |
+| --- | --- | --- |
+| Agentic webdesign (5) | `agentic-web-readiness`, `nextjs-shadcn-registry-architect`, `vercel-ui-sdk-agent-bridge`, `webmcp-browser-tools`, `cinematic-refero-webdesign` | [Ranking](./rankings/agentic-web-readiness.md) · [2026 rubric](./rubrics/agent-readiness-2026-rubric.md) |
+| Agentic funnel architecture (5) | `aeo-geo-entity-authority`, `agentic-diagnostic-lead-magnets`, `demand-signal-waitlist-funnels`, `polar-whop-human-gated-commerce`, `autonomous-brand-org-ops` | [Ranking](./rankings/agentic-funnel-architecture.md) · [2026 rubric](./rubrics/agent-readiness-2026-rubric.md) |
 
 ## How it integrates
 
