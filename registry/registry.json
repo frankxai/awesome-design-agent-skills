@@ -508,7 +508,7 @@
       "starBasis": "parent-repo",
       "starRepo": "frankxai/claude-skills-library",
       "verdict": "evaluated",
-      "description": "Six-pillar agent discovery on Next.js 16: llms.txt, Accept text/markdown + Vary: Accept, RFC 9727 /.well-known/api-catalog, A2A agent.json, MCP mcp.json, JSON-LD @graph, and AI crawler robots.txt. Install: npx skills add frankxai/claude-skills-library --skill agentic-web-readiness."
+      "description": "Six-pillar agent discovery on Next.js 16: llms.txt, Accept text/markdown + Vary: Accept, RFC 9727 /.well-known/api-catalog, A2A agent-card.json, MCP mcp.json, JSON-LD @graph, and AI crawler robots.txt. Install: npx skills add frankxai/claude-skills-library --skill agentic-web-readiness."
     },
     {
       "name": "nextjs-shadcn-registry-architect",
@@ -559,7 +559,7 @@
       "starBasis": "parent-repo",
       "starRepo": "frankxai/claude-skills-library",
       "verdict": "evaluated",
-      "description": "Schema-validated navigator.modelContext WebMCP browser tools with fail-closed Doctrine-0 allow gates blocking storage exfiltration, unauthorized checkout, and indirect prompt injection. Install: npx skills add frankxai/claude-skills-library --skill webmcp-browser-tools."
+      "description": "Schema-validated WebMCP browser tools (modelContext) with fail-closed Doctrine-0 allow gates blocking storage exfiltration, unauthorized checkout, and indirect prompt injection. Install: npx skills add frankxai/claude-skills-library --skill webmcp-browser-tools."
     },
     {
       "name": "cinematic-refero-webdesign",

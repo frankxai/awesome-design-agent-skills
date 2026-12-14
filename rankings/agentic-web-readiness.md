@@ -16,7 +16,7 @@ npx skills add frankxai/claude-skills-library --skill cinematic-refero-webdesign
 
 ## What this ranking rewards
 
-- Standards-compliant HTTP discovery (`llms.txt`, RFC 9727 `api-catalog`, A2A, MCP `2026-07-28`)
+- Standards-compliant HTTP discovery (`llms.txt`, RFC 9727 `api-catalog`, A2A `agent-card.json`, MCP server card; MCP's current revision is `2026-07-28` per [modelcontextprotocol.io/specification/versioning](https://modelcontextprotocol.io/specification/versioning))
 - Safe CDN caching (`Vary: Accept`) and zero soft-200 `.well-known` SPA traps
 - Headless UI behavior primitives decoupled from brittle DOM scraping
 - Fail-closed browser tool boundaries blocking token exfiltration and autonomous spend
@@ -30,7 +30,7 @@ npx skills add frankxai/claude-skills-library --skill cinematic-refero-webdesign
 
 **Best for:** shipping the six-pillar discovery contract on Next.js 16 and edge properties.
 
-- Wires `/llms.txt`, `Accept: text/markdown` content negotiation with mandatory `Vary: Accept`, RFC 9727 `/.well-known/api-catalog` (`application/linkset+json`) + HTTP `Link` headers, A2A `/.well-known/agent.json`, MCP `/.well-known/mcp.json`, JSON-LD `@graph`, and AI crawler `robots.txt` policies.
+- Wires `/llms.txt`, `Accept: text/markdown` content negotiation with mandatory `Vary: Accept`, RFC 9727 `/.well-known/api-catalog` (`application/linkset+json`) + HTTP `Link` headers, A2A `/.well-known/agent-card.json`, MCP `/.well-known/mcp.json`, JSON-LD `@graph`, and AI crawler `robots.txt` policies.
 - Prevents the two most common production bugs: CDN Markdown cache poisoning and soft-200 HTML shells on `.well-known` JSON endpoints.
 
 ### 2. `cinematic-refero-webdesign`
@@ -64,7 +64,7 @@ npx skills add frankxai/claude-skills-library --skill cinematic-refero-webdesign
 
 **Path:** `free-skills/webmcp-browser-tools` in [`frankxai/claude-skills-library`](https://github.com/frankxai/claude-skills-library)
 
-**Best for:** exposing client-side `navigator.modelContext` tools to AI browsers safely.
+**Best for:** exposing client-side WebMCP (`modelContext`) tools to AI browsers safely; the rubric targets the current draft's `document.modelContext`.
 
 - Enforces strict JSON Schema + Zod `.strict()` runtime parsing, component-unmount `unregisterTool` cleanup, JWT/cookie output redaction, untrusted-data taint tagging against indirect prompt injection, and `requestUserInteraction` human gates.
 
