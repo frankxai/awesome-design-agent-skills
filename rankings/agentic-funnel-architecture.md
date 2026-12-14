@@ -32,7 +32,7 @@ npx skills add frankxai/claude-skills-library --skill autonomous-brand-org-ops
 
 **Best for:** replacing email-gated PDFs with interactive technical scanners inspired by Ora and `isitagentready`.
 
-- Delivers the complete 6-pillar readiness score and a tailored `AGENT-READY-KIT` remediation bundle upfront at `EUR 0` before offering optional email sign-up for drift alerts or CI workflows.
+- Delivers the complete 6-pillar readiness score and a tailored `AGENT-READY-KIT` remediation bundle upfront without payment or email gating before offering optional email sign-up for drift alerts or CI workflows.
 - Hardens edge URL probers against SSRF (blocking private CIDRs, loopback, cloud IMDS `169.254.169.254`, and unvalidated redirects) while supporting a zero-backend client-side header-paste fallback.
 
 ### 2. `aeo-geo-entity-authority`
@@ -57,7 +57,7 @@ npx skills add frankxai/claude-skills-library --skill autonomous-brand-org-ops
 
 **Path:** `free-skills/polar-whop-human-gated-commerce` in [`frankxai/claude-skills-library`](https://github.com/frankxai/claude-skills-library)
 
-**Best for:** packaging BYOK digital products across Polar (`USD 67` / `EUR 149` one-time CLI and registry packs) and Whop (`EUR 0` starter companion + community tiers).
+**Best for:** packaging BYOK digital products across Polar (one-time CLI and registry packs backed by verified release-manifest SKUs and buyer-stated price bands) and Whop (free starter companion and community tiers).
 
 - Compiles deterministic per-file SHA-256 `RELEASE_MANIFEST.json` proofs and raw-body HMAC Standard Webhooks handlers with 300-second replay protection.
 - Enforces fail-closed human governance: agents stage SKU manifests and tests, while a named human operator activates live pricing, coupons, or refunds.
