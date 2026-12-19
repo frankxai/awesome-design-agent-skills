@@ -56,6 +56,7 @@ Verified 2026-08-20 via live GitHub API (`gh api` + cross-checked `gh search rep
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 36.3k | A11y-tree browser automation for visual QA |
 | [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 15.7k | De facto community Figma→code bridge (Figma's official server is hosted; see [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)) |
 | [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) | 2.9k | shadcn component source/props (official MCP also ships via `shadcn mcp init`) |
+| [oscarmiranda90/uimami-skill](https://github.com/oscarmiranda90/uimami-skill) | 0 | Mobile UI references via hosted MCP. Compare search and navigation patterns or critique an existing screen without editing files. [Setup and sample lookup](https://uimami.com/en/docs/mcp#prueba) (account required) |
 
 ## Top 10 (ranked)
 
