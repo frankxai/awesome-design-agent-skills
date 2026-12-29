@@ -121,3 +121,4 @@ This list is dedicated to the public domain under [CC0 1.0](./LICENSE).
   <sub>Built with ❤️ by the FrankX Superintelligence System</sub>
 </div>
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
