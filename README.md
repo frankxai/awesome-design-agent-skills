@@ -89,6 +89,22 @@ The headline finding: the three biggest **this-repo** design skills (ui-ux-pro-m
 > New to agent skills? Start with the [Getting Started Guide](./GETTING_STARTED.md),
 > then use the [anti-slop rubric](./rubrics/anti-slop-rubric.md) and the 0-100 [agent readiness 2026 rubric](./rubrics/agent-readiness-2026-rubric.md) on a rendered result.
 
+## Specialist design skills (checked 2026-12-29)
+
+Each one covers a job the stack above does not. We read the licence and skill files but did not benchmark the results. Star counts are left out because they do not measure quality.
+
+| Job | Skill | Licence | Know before installing |
+| --- | --- | --- | --- |
+| Remove the generated look, including Arabic and Hebrew layouts | [unslop](https://github.com/heydamir/unslop) | CC BY 4.0 | Keep the attribution if you adapt it |
+| Make small interactions feel finished | [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | MIT | Markdown only |
+| Explore several directions, then refine from screenshots | [oil-ui](https://github.com/oil-oil/oil-ui) | MIT | Pick one direction before refining |
+| Enforce design-system rules in code | [shadcn/lint](https://github.com/shadcn-ui/lint) | MIT | ESLint and Oxlint plugin for Tailwind v4, not a skill |
+| Turn a brand into a reusable design-language skill | [hue](https://github.com/dominikmartn/hue) | MIT | Fetches the brand pages you give it |
+| Design and test a logo | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | MIT | Large bundled image library; its checks are not trademark clearance |
+| Draw sequence, ER, journey, Sankey and other diagrams | [diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT | PNG export needs Playwright |
+| Extract tokens and score design debt on a live site | [design-extract](https://github.com/Manavarya09/design-extract) | MIT | Runs an unpinned npm package and a crawler; pin the version |
+| Add layout variety and check for template patterns | [Hallmark](https://github.com/Nutlope/hallmark) | MIT | Optional installer writes a hook to your Claude settings; image generation is a paid API |
+
 ## Agentic webdesign and funnel skills (`npx skills add`)
 
 Ten evaluated skills in [`frankxai/claude-skills-library`](https://github.com/frankxai/claude-skills-library) pair reference-locked frontend craft with machine-verifiable discovery and honest conversion engineering (`npx skills add frankxai/claude-skills-library`):
