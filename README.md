@@ -2,7 +2,7 @@
 
 # Awesome Design Agent Skills
 
-<img src="./hero.jpg" width="100%" alt="Awesome Design Agent Skills Hero Banner" />
+<img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, two designers and the robot crew choose photos and colour swatches from a printed board">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Link Check](https://github.com/frankxai/awesome-design-agent-skills/actions/workflows/link-checker.yml/badge.svg)](https://github.com/frankxai/awesome-design-agent-skills/actions/workflows/link-checker.yml)
@@ -121,3 +121,4 @@ This list is dedicated to the public domain under [CC0 1.0](./LICENSE).
   <sub>Built with ❤️ by the FrankX Superintelligence System</sub>
 </div>
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
