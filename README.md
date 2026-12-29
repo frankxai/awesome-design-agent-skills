@@ -2,7 +2,7 @@
 
 # Awesome Design Agent Skills
 
-<img src="./hero.jpg" width="100%" alt="Awesome Design Agent Skills Hero Banner" />
+<img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, two designers and the robot crew choose photos and colour swatches from a printed board">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Link Check](https://github.com/frankxai/awesome-design-agent-skills/actions/workflows/link-checker.yml/badge.svg)](https://github.com/frankxai/awesome-design-agent-skills/actions/workflows/link-checker.yml)
