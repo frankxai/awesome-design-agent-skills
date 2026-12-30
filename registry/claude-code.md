@@ -33,6 +33,7 @@ Verified 2026-08-20 via live GitHub API (`gh api` + cross-checked `gh search rep
 | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | ibelick | — | — | design-system | Evidence-led DESIGN.md extraction from existing code | solid |
 | [claude-design-skill](https://github.com/jiji262/claude-design-skill) | jiji262 | 180 | — | workflow | Portable adaptation of claude.ai's internal Claude Design canvas prompt | niche |
 | [design-system-ops](https://github.com/murphytrueman/design-system-ops) | murphytrueman | 159 | — | design-system | Maintenance workflows for a *live* design system | niche |
+| [whatishipped](https://github.com/selan-ai/whatishipped) | Selan | 0 | — | design-system | Recreates a mobile app's UI as it ships: every screen, state, component and journey of an iOS or Android app, drawn from its code and checked against the app's own screenshots | — |
 | [claudedesignskills](https://github.com/freshtechbro/claudedesignskills) | freshtechbro | 753 | — | motion/3d | Three.js/R3F-adjacent interactive experience skills | niche |
 | [obra/superpowers](https://github.com/obra/superpowers) | Jesse Vincent | 274.3k | — | workflow | General agentic SDLC methodology — NOT a design pack; listed because its composable-skill pattern shaped the ecosystem | contextual only |
 
