@@ -266,47 +266,65 @@
     "ariakit/ariakit": {
       "use": "read-first",
       "licence": "MIT for packages, other terms elsewhere",
-      "from": "README, License section"
+      "from": "README, License section",
+      "readOn": "2026-12-30",
+      "terms": "f896dbb997f77d41"
     },
     "petyosi/react-virtuoso": {
       "use": "sell",
       "licence": "MIT",
-      "from": "README, License section"
+      "from": "README, License section",
+      "readOn": "2026-12-30",
+      "terms": "b687403e28354d9d"
     },
     "greensock/GSAP": {
       "use": "read-first",
       "licence": "GSAP standard licence",
-      "from": "gsap.com/standard-license"
+      "from": "gsap.com/standard-license",
+      "readOn": "2026-12-30",
+      "terms": "d77d638728d4d2a1"
     },
     "zerostaticthemes/square-ui": {
       "use": "read-first",
       "licence": "ln-dev UI License",
-      "from": "LICENSE file, custom text"
+      "from": "LICENSE file, custom text",
+      "readOn": "2026-12-30",
+      "terms": "d51d66e494779f47"
     },
     "anthropics/skills": {
       "use": "read-first",
       "licence": "differs by skill",
-      "from": "no licence file at the root"
+      "from": "no licence file at the root",
+      "readOn": "2026-12-30",
+      "terms": "0e7d07ee6ebef2a8"
     },
     "vercel-labs/agent-skills": {
       "use": "read-first",
       "licence": "no licence file at the root",
-      "from": "README has a License section"
+      "from": "README has a License section",
+      "readOn": "2026-12-30",
+      "terms": "a688da5d4dbdc2cb"
     },
     "lucide-icons/lucide": {
       "use": "sell",
       "licence": "ISC, some icons MIT",
-      "from": "licence file"
+      "from": "licence file",
+      "readOn": "2026-12-30",
+      "terms": "2ceca59f710ccbf2"
     },
     "udecode/plate": {
       "use": "sell",
-      "licence": "MIT, some packages differ",
-      "from": "licence file"
+      "licence": "MIT, Pro templates and modules are commercial",
+      "from": "licence file and README, License section",
+      "readOn": "2026-12-30",
+      "terms": "3cf2177a9785b3c0"
     },
     "modelcontextprotocol/ext-apps": {
       "use": "sell",
       "licence": "Apache-2.0 and MIT",
-      "from": "licence file"
+      "from": "licence file",
+      "readOn": "2026-12-30",
+      "terms": "d004e361e9db2a97"
     }
   }
 }

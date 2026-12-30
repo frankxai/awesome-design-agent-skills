@@ -2,7 +2,12 @@
 
 159 free projects for building websites, apps and AI products, sorted by the job you have. For each one we read the licence itself, so you know whether it may go inside something you sell.
 
-Read on 2026-12-30. **150** may go inside a product you sell. **3** may not, although they look free: React Bits, Canvas UI and Animate UI add a Commons Clause to the MIT text. **5** have own or mixed terms.
+Read on 2026-12-30:
+
+- **150** may go inside anything you sell, kits and templates included. Keep the notice.
+- **3** may go inside a finished site or app, also a paid one or one for a client: [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits), [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui), [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui). Their licences forbid selling or passing on the components themselves, alone or in a bundle. Keep them out of kits, templates and component packs.
+- **1** may go inside if you also tell people how to get the source of its files, changed or not: [vercel/satori](https://github.com/vercel/satori).
+- **5** have own or mixed terms, to read before you sell anything with them inside: [ariakit/ariakit](https://github.com/ariakit/ariakit), [greensock/GSAP](https://github.com/greensock/GSAP), [zerostaticthemes/square-ui](https://github.com/zerostaticthemes/square-ui), [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills), [anthropics/skills](https://github.com/anthropics/skills).
 
 ## Start here
 
@@ -23,7 +28,7 @@ The picks are an editor's choice based on licence, upkeep, scope and fit. We hav
 
 ## For coding agents
 
-Read [`parts.json`](./parts.json). Filter on `use` before you copy code into a product that will be sold, and copy the project's notice with it.
+Read [`parts.json`](./parts.json). Filter on `use` before you copy code into a product that will be sold. `meaningOfUse` says what each value allows and asks for. Copy the project's notice with the code.
 
 ## Foundations
 
@@ -32,7 +37,7 @@ You want accessible behaviour and your own look on top.
 | Project | Good for | Inside something you sell? | Licence | Stars | Last change |
 |---|---|---|---|---|---|
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Components copied into your project, plus the registry format the rest of this page uses | Yes, keep the notice | MIT | 132k | 2026-12-28 |
-| [mui/base-ui](https://github.com/mui/base-ui) | Unstyled dialogs, menus and selects. The default base under shadcn/ui since July 2026 | Yes, keep the notice | MIT | 12k | 2026-12-29 |
+| [mui/base-ui](https://github.com/mui/base-ui) | Unstyled dialogs, menus and selects. The default base under shadcn/ui since July 2026 | Yes, keep the notice | MIT | 12k | 2026-12-30 |
 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | Unstyled primitives with the largest installed base. Choose it for existing Radix projects | Yes, keep the notice | MIT | 20k | 2026-12-28 |
 | [vercel-labs/ui](https://github.com/vercel-labs/ui) | Vercel UI SDK: unstyled parts an AI agent can read and operate, with a confirm step for a person. Still beta | Yes, keep the notice | Apache-2.0 | 9.3k | 2026-12-28 |
 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | React Aria: the deepest handling of keyboard, touch, dates and languages | Yes, keep the notice | Apache-2.0 | 16k | 2026-12-22 |
@@ -57,7 +62,7 @@ You want a styled set today and will adjust it later.
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) | Themeable React system with style props | Yes, keep the notice | MIT | 41k | 2026-12-27 |
 | [untitleduico/react](https://github.com/untitleduico/react) | Free half of Untitled UI React. The larger set is paid | Yes, keep the notice | MIT | 2.1k | 2026-12-30 |
 | [keenthemes/reui](https://github.com/keenthemes/reui) | More than 1,000 shadcn-style parts and examples | Yes, keep the notice | MIT | 4.8k | 2026-12-07 |
-| [irsyadadl/intentui](https://github.com/irsyadadl/intentui) | React Aria behaviour with a shadcn way of working | Yes, keep the notice | MIT | 2.0k | 2026-12-28 |
+| [irsyadadl/intentui](https://github.com/irsyadadl/intentui) | React Aria behaviour with a shadcn way of working | Yes, keep the notice | MIT | 2.0k | 2026-12-30 |
 | [jolbol1/jolly-ui](https://github.com/jolbol1/jolly-ui) | shadcn looks on React Aria behaviour | Yes, keep the notice | MIT | 1.1k | 2026-11-01 |
 | [reshaped-ui/reshaped](https://github.com/reshaped-ui/reshaped) | React and Figma parts that match | Yes, keep the notice | MIT | 2.3k | 2026-12-29 |
 | [carbon-design-system/carbon](https://github.com/carbon-design-system/carbon) | IBM's system, strong on dense business screens | Yes, keep the notice | Apache-2.0 | 9.7k | 2026-12-29 |
@@ -69,7 +74,7 @@ You want a styled set today and will adjust it later.
 | [bergside/flowbite](https://github.com/bergside/flowbite) | Tailwind parts with plain JavaScript | Yes, keep the notice | MIT | 9.4k | 2026-12-29 |
 | [Chainlift/liftkit](https://github.com/Chainlift/liftkit) | Spacing and type set by proportion | Yes, keep the notice | Apache-2.0 | 3.3k | 2026-12-29 |
 | [ekmas/neobrutalism-components](https://github.com/ekmas/neobrutalism-components) | Thick borders and flat colour | Yes, keep the notice | MIT | 5.7k | 2026-11-25 |
-| [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | shadcn parts in a hand-drawn style | Yes, keep the notice | MIT | 922 | 2026-11-01 |
+| [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | shadcn parts in a hand-drawn style | Yes, keep the notice | MIT | 924 | 2026-11-01 |
 
 ## Landing page blocks
 
@@ -83,7 +88,7 @@ You need a hero, prices, features and a footer.
 | [tailark/blocks](https://github.com/tailark/blocks) | Clean marketing blocks. More blocks are paid | Yes, keep the notice | MIT | 2.4k | 2026-07-29 |
 | [markmead/hyperui](https://github.com/markmead/hyperui) | Plain Tailwind HTML you can paste anywhere | Yes, keep the notice | MIT | 12k | 2026-12-23 |
 | [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts) | Layouts and effects with good variety | Yes, keep the notice | MIT | 4.0k | 2026-12-21 |
-| [kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui) | Marketing and AI parts for shadcn projects | Yes, keep the notice | MIT | 2.5k | 2026-12-29 |
+| [kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui) | Marketing and AI parts for shadcn projects | Yes, keep the notice | MIT | 2.5k | 2026-12-30 |
 | [educlopez/smoothui](https://github.com/educlopez/smoothui) | Small interactions with careful motion | Yes, keep the notice | MIT | 1.2k | 2026-12-29 |
 | [anelkabag/bag-ui](https://github.com/anelkabag/bag-ui) | A shadcn registry of page parts | Yes, keep the notice | MIT | 585 | 2026-12-28 |
 | [crafter-station/elements](https://github.com/crafter-station/elements) | Blocks that work end to end: sign-in, payments, AI and logos | Yes, keep the notice | MIT | 569 | 2026-12-17 |
@@ -109,9 +114,9 @@ Something should move, and the page should stay fast.
 | [shuding/cobe](https://github.com/shuding/cobe) | A small WebGL globe | Yes, keep the notice | MIT | 6.2k | 2026-12-15 |
 | [itshover/itshover](https://github.com/itshover/itshover) | Icons that move on hover | Yes, keep the notice | Apache-2.0 | 2.8k | 2026-12-20 |
 | [fand/vfx-js](https://github.com/fand/vfx-js) | WebGL effects on ordinary images and text | Yes, keep the notice | MIT | 1.2k | 2026-11-25 |
-| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | A very large set of animated parts. Not for kits or templates you sell | **No.** Your own sites and apps only | MIT + Commons Clause | 55k | 2026-12-29 |
-| [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) | Canvas and WebGL parts. Not for kits or templates you sell | **No.** Your own sites and apps only | MIT + Commons Clause | 6.2k | 2026-12-27 |
-| [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) | Animated shadcn parts. Not for kits or templates you sell | **No.** Your own sites and apps only | MIT + Commons Clause | 5.7k | 2026-12-21 |
+| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | A very large set of animated parts. Not for kits or templates you sell | In a finished site or app, yes. **In a kit or template, no** | MIT + Commons Clause | 55k | 2026-12-29 |
+| [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) | Canvas and WebGL parts. Not for kits or templates you sell | In a finished site or app, yes. **In a kit or template, no** | MIT + Commons Clause | 6.2k | 2026-12-27 |
+| [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) | Animated shadcn parts. Not for kits or templates you sell | In a finished site or app, yes. **In a kit or template, no** | MIT + Commons Clause | 5.7k | 2026-12-21 |
 
 ## AI chat and agent screens
 
@@ -130,7 +135,7 @@ People watch an AI work, check its sources and approve what it does.
 | [vercel/streamdown](https://github.com/vercel/streamdown) | Markdown that stays intact while it streams | Yes, keep the notice | Apache-2.0 | 5.8k | 2026-12-22 |
 | [richardgill/llm-ui](https://github.com/richardgill/llm-ui) | Smooth output for text, code and custom blocks from a model | Yes, keep the notice | MIT | 1.8k | 2026-09-29 |
 | [lobehub/lobe-ui](https://github.com/lobehub/lobe-ui) | The parts behind LobeChat | Yes, keep the notice | MIT | 2.3k | 2026-12-27 |
-| [nazmijavier/uistacks](https://github.com/nazmijavier/uistacks) | Free half of UI Stacks. The larger set is paid | Yes, keep the notice | MIT | 163 | 2026-12-28 |
+| [nazmijavier/uistacks](https://github.com/nazmijavier/uistacks) | Free half of UI Stacks. The larger set is paid | Yes, keep the notice | MIT | 163 | 2026-12-30 |
 | [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui) | Prompt boxes, blocks and templates for AI products | Yes, keep the notice | MIT | 155 | 2026-12-24 |
 | [cacheplane/threadplane](https://github.com/cacheplane/threadplane) | Chat with threads that survive a restart | Yes, keep the notice | MIT | 167 | 2026-12-30 |
 | [deeplethe/solid-glass](https://github.com/deeplethe/solid-glass) | A tactile glass look for AI apps | Yes, keep the notice | MIT | 1.6k | 2026-10-16 |
@@ -155,7 +160,7 @@ An agent should draw an interface, or use yours.
 | [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | A framework for MCP servers and apps | Yes, keep the notice | MIT | 11k | 2026-12-29 |
 | [alpic-ai/skybridge](https://github.com/alpic-ai/skybridge) | TypeScript framework for MCP Apps and ChatGPT apps | Yes, keep the notice | MIT | 2.2k | 2026-12-24 |
 | [shadcn-labs/mcpcn](https://github.com/shadcn-labs/mcpcn) | shadcn parts for apps inside ChatGPT and Claude | Yes, keep the notice | MIT | 69 | 2026-12-28 |
-| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | Apps made to be used by people and agents | Yes, keep the notice | MIT | 7.9k | 2026-12-29 |
+| [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) | Apps made to be used by people and agents | Yes, keep the notice | MIT | 7.9k | 2026-12-30 |
 | [GoogleChromeLabs/webmcp-tools](https://github.com/GoogleChromeLabs/webmcp-tools) | Chrome's tools and demos for WebMCP, where a page offers actions to an agent | Yes, keep the notice | Apache-2.0 | 850 | 2026-12-29 |
 | [agentcathq/webmcp-react](https://github.com/agentcathq/webmcp-react) | React hooks for WebMCP | Yes, keep the notice | MIT | 92 | 2026-12-18 |
 | [nekuda-ai/webmcp-kit](https://github.com/nekuda-ai/webmcp-kit) | A coding agent plugin that adds WebMCP to a site | Yes, keep the notice | MIT | 54 | 2026-12-11 |
@@ -231,7 +236,7 @@ You need one thing and want the best version of it.
 | [pacocoursey/next-themes](https://github.com/pacocoursey/next-themes) | Dark mode without a flash | Yes, keep the notice | MIT | 6.4k | 2025-05-31 |
 | [resend/react-email](https://github.com/resend/react-email) | Emails written in React | Yes, keep the notice | MIT | 20k | 2026-12-29 |
 | [arikchakma/maily.to](https://github.com/arikchakma/maily.to) | An email editor for your users | Yes, keep the notice | MIT | 4.1k | 2026-12-25 |
-| [udecode/plate](https://github.com/udecode/plate) | Rich text editor with AI and shadcn/ui | Yes, keep the notice | MIT, some packages differ | 17k | 2026-12-29 |
+| [udecode/plate](https://github.com/udecode/plate) | Rich text editor with AI and shadcn/ui | Yes, keep the notice | MIT, Pro templates and modules are commercial | 17k | 2026-12-29 |
 | [better-auth-ui/better-auth-ui](https://github.com/better-auth-ui/better-auth-ui) | Sign-in screens for Better Auth | Yes, keep the notice | MIT | 1.7k | 2026-12-28 |
 | [shadcn-labs/form-builder](https://github.com/shadcn-labs/form-builder) | Builds shadcn forms | Yes, keep the notice | MIT | 2.7k | 2026-12-23 |
 | [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn) | PDF documents from components | Yes, keep the notice | MIT | 3.3k | 2026-12-28 |
@@ -239,7 +244,7 @@ You need one thing and want the best version of it.
 | [shadcn-labs/snapcn](https://github.com/shadcn-labs/snapcn) | Product demo videos for Remotion | Yes, keep the notice | MIT | 822 | 2026-12-28 |
 | [evilrabbit/lifeline](https://github.com/evilrabbit/lifeline) | A timeline | Yes, keep the notice | MIT | 557 | 2026-12-17 |
 | [shikijs/shiki](https://github.com/shikijs/shiki) | Code highlighting | Yes, keep the notice | MIT | 14k | 2026-12-29 |
-| [vercel/satori](https://github.com/vercel/satori) | Share images from HTML and CSS | Yes, share changes to its files | MPL-2.0 | 14k | 2026-12-29 |
+| [vercel/satori](https://github.com/vercel/satori) | Share images from HTML and CSS | Yes, and offer the source of its files, changed or not | MPL-2.0 | 14k | 2026-12-29 |
 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | Icons, the shadcn default | Yes, keep the notice | ISC, some icons MIT | 27k | 2026-12-29 |
 | [tabler/tabler-icons](https://github.com/tabler/tabler-icons) | A very large outline icon set | Yes, keep the notice | MIT | 23k | 2026-12-29 |
 | [phosphor-icons/react](https://github.com/phosphor-icons/react) | Icons in six weights | Yes, keep the notice | MIT | 1.8k | 2026-01-06 |
@@ -259,7 +264,7 @@ A coding agent builds the page and it should still look like yours.
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Motion and interface craft for agents | Yes, keep the notice | MIT | 69k | 2026-12-26 |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Vercel's interface guidelines as skills | Read its terms first | no licence file at the root | 37k | 2026-12-11 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's skills, including frontend design. Licences differ by skill | Read its terms first | differs by skill | 214k | 2026-12-22 |
-| [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) | The long list, when this one is too short | Yes, keep the notice | MIT | 21k | 2026-12-29 |
+| [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) | The long list, when this one is too short | Yes, keep the notice | MIT | 21k | 2026-12-30 |
 
 ## Stopped
 
@@ -277,6 +282,6 @@ Archived by their owners. The code still works, nobody maintains it.
 
 ## Keep it current
 
-`node parts/build.mjs` reads every licence file again and rewrites this page. It stops when a project has been archived. Add a project in [`picks.json`](./picks.json) with one line on what it is good for.
+`node parts/build.mjs` reads every licence file again and rewrites this page. It stops when a project has been archived. It also stops when the terms of a project we read by hand have changed, so an old decision never gets a new date. GSAP keeps its terms on its own website, which the script does not read. Add a project in [`picks.json`](./picks.json) with one line on what it is good for.
 
 This is a reading of public licence files and no legal advice. We read the licence at the root of each project. Where there was none, we read its README and say so in `parts.json`. Single folders, fonts and pictures can have other terms, and licences change, so check before you ship.

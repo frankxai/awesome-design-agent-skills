@@ -2,9 +2,9 @@
  "readOn": "2026-12-30",
  "total": 159,
  "meaningOfUse": {
-  "sell": "may go inside a kit, template or product you sell, with its notice",
-  "sell-with-care": "may go inside, changes to its own files stay open",
-  "own-sites": "fine on your own sites and apps, never inside a kit or template you sell",
+  "sell": "may go inside a kit, template or product you sell, with its notice. Apache-2.0 also asks you to mark the files you changed",
+  "sell-with-care": "may go inside a product you sell. If you distribute that product, the project's own files stay under their licence, changed or not, and you tell people how to get their source",
+  "no-resale": "may go inside a finished site or app, also a paid one or one for a client. Do not sell or pass on the components themselves, alone or in a bundle. We read a kit, a template and a component pack as a bundle",
   "share-alike": "your product has to be open under the same terms",
   "read-first": "own or mixed terms"
  },
@@ -23,7 +23,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 131986,
+     "stars": 131995,
      "lastChange": "2026-12-28",
      "commit": "00d00f6a6",
      "archived": false
@@ -36,8 +36,8 @@
      "licence": "MIT",
      "readFrom": "licence file",
      "stars": 11783,
-     "lastChange": "2026-12-29",
-     "commit": "9c45c5059",
+     "lastChange": "2026-12-30",
+     "commit": "cd625304f",
      "archived": false
     },
     {
@@ -47,7 +47,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 19946,
+     "stars": 19952,
      "lastChange": "2026-12-28",
      "commit": "c86dc05ec",
      "archived": false
@@ -59,7 +59,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 9347,
+     "stars": 9348,
      "lastChange": "2026-12-28",
      "commit": "15e4f4b19",
      "archived": false
@@ -71,7 +71,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 16183,
+     "stars": 16184,
      "lastChange": "2026-12-22",
      "commit": "5b5b089cd",
      "archived": false
@@ -95,6 +95,7 @@
      "use": "read-first",
      "licence": "MIT for packages, other terms elsewhere",
      "readFrom": "README, License section",
+     "readByHandOn": "2026-12-30",
      "stars": 8694,
      "lastChange": "2026-12-30",
      "commit": "8b8d355bb",
@@ -107,7 +108,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 28877,
+     "stars": 28879,
      "lastChange": "2026-04-13",
      "commit": "eea57cf46",
      "archived": false
@@ -119,7 +120,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 99344,
+     "stars": 99347,
      "lastChange": "2026-12-09",
      "commit": "4a74dde2e",
      "archived": false
@@ -176,7 +177,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 38254,
+     "stars": 38257,
      "lastChange": "2026-12-29",
      "commit": "8b1632e79",
      "archived": false
@@ -212,7 +213,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 99612,
+     "stars": 99613,
      "lastChange": "2026-12-29",
      "commit": "4d6ef82eb",
      "archived": false
@@ -261,8 +262,8 @@
      "licence": "MIT",
      "readFrom": "licence file",
      "stars": 1986,
-     "lastChange": "2026-12-28",
-     "commit": "7c378f275",
+     "lastChange": "2026-12-30",
+     "commit": "f99d537ee",
      "archived": false
     },
     {
@@ -356,7 +357,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 43311,
+     "stars": 43313,
      "lastChange": "2026-12-10",
      "commit": "6b542047b",
      "archived": false
@@ -404,7 +405,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 922,
+     "stars": 924,
      "lastChange": "2026-11-01",
      "commit": "4bdb64794",
      "archived": false
@@ -425,7 +426,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 8291,
+     "stars": 8292,
      "lastChange": "2026-10-29",
      "commit": "d71b1428b",
      "archived": false
@@ -437,9 +438,9 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 24813,
+     "stars": 24829,
      "lastChange": "2026-12-30",
-     "commit": "7f784bac8",
+     "commit": "70aaf69db",
      "archived": false
     },
     {
@@ -473,7 +474,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 12300,
+     "stars": 12301,
      "lastChange": "2026-12-23",
      "commit": "bd3c26a53",
      "archived": false
@@ -485,7 +486,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 4003,
+     "stars": 4006,
      "lastChange": "2026-12-21",
      "commit": "2da20b7a2",
      "archived": false
@@ -497,9 +498,9 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 2549,
-     "lastChange": "2026-12-29",
-     "commit": "f887536e5",
+     "stars": 2550,
+     "lastChange": "2026-12-30",
+     "commit": "8a363eb95",
      "archived": false
     },
     {
@@ -509,7 +510,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 1199,
+     "stars": 1201,
      "lastChange": "2026-12-29",
      "commit": "327703563",
      "archived": false
@@ -578,7 +579,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 37767,
+     "stars": 37783,
      "lastChange": "2026-12-29",
      "commit": "48cb2b27b",
      "archived": false
@@ -602,7 +603,8 @@
      "use": "read-first",
      "licence": "GSAP standard licence",
      "readFrom": "gsap.com/standard-license",
-     "stars": 33371,
+     "readByHandOn": "2026-12-30",
+     "stars": 33378,
      "lastChange": "2026-11-04",
      "commit": "5e6c35ff8",
      "archived": false
@@ -638,7 +640,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 6309,
+     "stars": 6310,
      "lastChange": "2026-12-28",
      "commit": "c4d95cf35",
      "archived": false
@@ -650,7 +652,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 34786,
+     "stars": 34787,
      "lastChange": "2026-12-03",
      "commit": "d23a8b4b6",
      "archived": false
@@ -662,7 +664,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 10389,
+     "stars": 10390,
      "lastChange": "2026-12-03",
      "commit": "cde4f6aed",
      "archived": false
@@ -674,7 +676,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 7956,
+     "stars": 7958,
      "lastChange": "2026-09-01",
      "commit": "68802d542",
      "archived": false
@@ -686,7 +688,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 8209,
+     "stars": 8217,
      "lastChange": "2026-12-29",
      "commit": "857e194f4",
      "archived": false
@@ -731,10 +733,10 @@
      "repo": "DavidHDev/react-bits",
      "url": "https://github.com/DavidHDev/react-bits",
      "for": "A very large set of animated parts. Not for kits or templates you sell",
-     "use": "own-sites",
+     "use": "no-resale",
      "licence": "MIT + Commons Clause",
      "readFrom": "licence file",
-     "stars": 55458,
+     "stars": 55468,
      "lastChange": "2026-12-29",
      "commit": "9dccc7e0f",
      "archived": false
@@ -743,10 +745,10 @@
      "repo": "DavidHDev/canvas-ui",
      "url": "https://github.com/DavidHDev/canvas-ui",
      "for": "Canvas and WebGL parts. Not for kits or templates you sell",
-     "use": "own-sites",
+     "use": "no-resale",
      "licence": "MIT + Commons Clause",
      "readFrom": "licence file",
-     "stars": 6181,
+     "stars": 6184,
      "lastChange": "2026-12-27",
      "commit": "bf97df3d7",
      "archived": false
@@ -755,10 +757,10 @@
      "repo": "imskyleen/animate-ui",
      "url": "https://github.com/imskyleen/animate-ui",
      "for": "Animated shadcn parts. Not for kits or templates you sell",
-     "use": "own-sites",
+     "use": "no-resale",
      "licence": "MIT + Commons Clause",
      "readFrom": "licence file",
-     "stars": 5665,
+     "stars": 5671,
      "lastChange": "2026-12-21",
      "commit": "43ac1f4d3",
      "archived": false
@@ -779,7 +781,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 13832,
+     "stars": 13834,
      "lastChange": "2026-12-29",
      "commit": "89174d115",
      "archived": false
@@ -791,7 +793,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 28793,
+     "stars": 28795,
      "lastChange": "2026-12-29",
      "commit": "15adfeefb",
      "archived": false
@@ -815,7 +817,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 3038,
+     "stars": 3046,
      "lastChange": "2026-12-29",
      "commit": "a4e167e72",
      "archived": false
@@ -839,7 +841,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 3234,
+     "stars": 3235,
      "lastChange": "2026-09-28",
      "commit": "5a9496635",
      "archived": false
@@ -912,8 +914,8 @@
      "licence": "MIT",
      "readFrom": "licence file",
      "stars": 163,
-     "lastChange": "2026-12-28",
-     "commit": "a06323c96",
+     "lastChange": "2026-12-30",
+     "commit": "f80ba9475",
      "archived": false
     },
     {
@@ -937,7 +939,7 @@
      "readFrom": "licence file",
      "stars": 167,
      "lastChange": "2026-12-30",
-     "commit": "b7aeb4916",
+     "commit": "aecee0324",
      "archived": false
     },
     {
@@ -947,7 +949,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 1558,
+     "stars": 1559,
      "lastChange": "2026-10-16",
      "commit": "6e8903e49",
      "archived": false
@@ -1016,7 +1018,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 39463,
+     "stars": 39464,
      "lastChange": "2026-12-30",
      "commit": "b6c87101d",
      "archived": false
@@ -1028,9 +1030,9 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 24106,
+     "stars": 24107,
      "lastChange": "2026-12-30",
-     "commit": "f03c02219",
+     "commit": "e062f7084",
      "archived": false
     },
     {
@@ -1040,7 +1042,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 20595,
+     "stars": 20600,
      "lastChange": "2026-12-29",
      "commit": "93730e57a",
      "archived": false
@@ -1052,7 +1054,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 28467,
+     "stars": 28488,
      "lastChange": "2026-12-28",
      "commit": "bc6ce3200",
      "archived": false
@@ -1088,6 +1090,7 @@
      "use": "sell",
      "licence": "Apache-2.0 and MIT",
      "readFrom": "licence file",
+     "readByHandOn": "2026-12-30",
      "stars": 3319,
      "lastChange": "2026-12-20",
      "commit": "28501ce9f",
@@ -1137,8 +1140,8 @@
      "licence": "MIT",
      "readFrom": "licence file",
      "stars": 7899,
-     "lastChange": "2026-12-29",
-     "commit": "e9f593d05",
+     "lastChange": "2026-12-30",
+     "commit": "4f59ec476",
      "archived": false
     },
     {
@@ -1193,7 +1196,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 27991,
+     "stars": 27992,
      "lastChange": "2026-12-30",
      "commit": "f7e354785",
      "archived": false
@@ -1205,7 +1208,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 28922,
+     "stars": 28924,
      "lastChange": "2026-12-28",
      "commit": "fd32d8eaf",
      "archived": false
@@ -1253,6 +1256,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "README, License section",
+     "readByHandOn": "2026-12-30",
      "stars": 6497,
      "lastChange": "2026-12-26",
      "commit": "362c28883",
@@ -1538,7 +1542,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 29297,
+     "stars": 29298,
      "lastChange": "2025-12-13",
      "commit": "4709861f7",
      "archived": false
@@ -1573,7 +1577,7 @@
      "readFrom": "licence file",
      "stars": 17491,
      "lastChange": "2026-12-30",
-     "commit": "de4aa7a93",
+     "commit": "22957e64f",
      "archived": false
     },
     {
@@ -1643,6 +1647,7 @@
      "use": "read-first",
      "licence": "ln-dev UI License",
      "readFrom": "LICENSE file, custom text",
+     "readByHandOn": "2026-12-30",
      "stars": 6243,
      "lastChange": "2026-09-15",
      "commit": "8985cb634",
@@ -1662,7 +1667,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 13859,
+     "stars": 13860,
      "lastChange": "2026-12-21",
      "commit": "0d32cb4cd",
      "archived": false
@@ -1674,7 +1679,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 13584,
+     "stars": 13588,
      "lastChange": "2025-10-29",
      "commit": "dd2250ed6",
      "archived": false
@@ -1686,7 +1691,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 3429,
+     "stars": 3430,
      "lastChange": "2026-09-10",
      "commit": "cf81845e5",
      "archived": false
@@ -1698,7 +1703,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 18216,
+     "stars": 18222,
      "lastChange": "2026-12-18",
      "commit": "5fb553acf",
      "archived": false
@@ -1744,8 +1749,9 @@
      "url": "https://github.com/udecode/plate",
      "for": "Rich text editor with AI and shadcn/ui",
      "use": "sell",
-     "licence": "MIT, some packages differ",
-     "readFrom": "licence file",
+     "licence": "MIT, Pro templates and modules are commercial",
+     "readFrom": "licence file and README, License section",
+     "readByHandOn": "2026-12-30",
      "stars": 16751,
      "lastChange": "2026-12-29",
      "commit": "d51c299a2",
@@ -1842,7 +1848,7 @@
      "use": "sell-with-care",
      "licence": "MPL-2.0",
      "readFrom": "licence file",
-     "stars": 14338,
+     "stars": 14339,
      "lastChange": "2026-12-29",
      "commit": "80e849bab",
      "archived": false
@@ -1854,7 +1860,8 @@
      "use": "sell",
      "licence": "ISC, some icons MIT",
      "readFrom": "licence file",
-     "stars": 26849,
+     "readByHandOn": "2026-12-30",
+     "stars": 26853,
      "lastChange": "2026-12-29",
      "commit": "2be8263e7",
      "archived": false
@@ -1899,7 +1906,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 30354,
+     "stars": 30355,
      "lastChange": "2026-12-09",
      "commit": "326ec860e",
      "archived": false
@@ -1959,7 +1966,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 133048,
+     "stars": 133105,
      "lastChange": "2026-12-29",
      "commit": "98b3a9d30",
      "archived": false
@@ -1971,7 +1978,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 69208,
+     "stars": 69225,
      "lastChange": "2026-12-26",
      "commit": "3ee2f065b",
      "archived": false
@@ -1983,7 +1990,8 @@
      "use": "read-first",
      "licence": "no licence file at the root",
      "readFrom": "README has a License section",
-     "stars": 36523,
+     "readByHandOn": "2026-12-30",
+     "stars": 36524,
      "lastChange": "2026-12-11",
      "commit": "18e8440f8",
      "archived": false
@@ -1995,7 +2003,8 @@
      "use": "read-first",
      "licence": "differs by skill",
      "readFrom": "no licence file at the root",
-     "stars": 213525,
+     "readByHandOn": "2026-12-30",
+     "stars": 213546,
      "lastChange": "2026-12-22",
      "commit": "719bc4d77",
      "archived": false
@@ -2008,8 +2017,8 @@
      "licence": "MIT",
      "readFrom": "licence file",
      "stars": 21011,
-     "lastChange": "2026-12-29",
-     "commit": "765f0ed68",
+     "lastChange": "2026-12-30",
+     "commit": "6cbe26d68",
      "archived": false
     }
    ]
