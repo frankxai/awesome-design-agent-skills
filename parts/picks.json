@@ -1,0 +1,312 @@
+{
+  "jobs": [
+    {
+      "id": "foundations",
+      "name": "Foundations",
+      "when": "You want accessible behaviour and your own look on top.",
+      "lead": "shadcn-ui/ui",
+      "why": "You own the code, coding agents know it well, and most other sets on this page install through its command.",
+      "items": [
+        ["shadcn-ui/ui", "Components copied into your project, plus the registry format the rest of this page uses"],
+        ["mui/base-ui", "Unstyled dialogs, menus and selects. The default base under shadcn/ui since July 2026"],
+        ["radix-ui/primitives", "Unstyled primitives with the largest installed base. Choose it for existing Radix projects"],
+        ["vercel-labs/ui", "Vercel UI SDK: unstyled parts an AI agent can read and operate, with a confirm step for a person. Still beta"],
+        ["adobe/react-spectrum", "React Aria: the deepest handling of keyboard, touch, dates and languages"],
+        ["chakra-ui/ark", "Unstyled parts for React, Vue, Solid and Svelte from one source"],
+        ["ariakit/ariakit", "Accessible parts and well-written examples. Licences differ by folder"],
+        ["tailwindlabs/headlessui", "Small unstyled set from the Tailwind team. Little recent change"],
+        ["tailwindlabs/tailwindcss", "The styling layer nearly everything here assumes"],
+        ["shadcn-ui/cn", "Merges Tailwind classes and settles conflicts"],
+        ["joe-bell/cva", "Typed size and colour variants for one component"]
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Complete component sets",
+      "when": "You want a styled set today and will adjust it later.",
+      "lead": "cosscom/ui",
+      "why": "One consistent hand, built on Base UI, and used in a real product (Cal.com).",
+      "items": [
+        ["cosscom/ui", "The design system behind Cal.com, installable part by part"],
+        ["meta/astryx", "Meta's design system: source you can take over, themes by CSS variable, guidance for agents"],
+        ["heroui-inc/heroui", "Polished React set with good defaults"],
+        ["mantinedev/mantine", "Very broad React set with hooks, forms and dates"],
+        ["mui/material-ui", "Material Design for React, with the longest record"],
+        ["chakra-ui/chakra-ui", "Themeable React system with style props"],
+        ["untitleduico/react", "Free half of Untitled UI React. The larger set is paid"],
+        ["keenthemes/reui", "More than 1,000 shadcn-style parts and examples"],
+        ["irsyadadl/intentui", "React Aria behaviour with a shadcn way of working"],
+        ["jolbol1/jolly-ui", "shadcn looks on React Aria behaviour"],
+        ["reshaped-ui/reshaped", "React and Figma parts that match"],
+        ["carbon-design-system/carbon", "IBM's system, strong on dense business screens"],
+        ["primer/react", "GitHub's own components"],
+        ["sadmann7/diceui", "Harder parts that shadcn/ui leaves out, such as sortable lists and mentions"],
+        ["shadcnblocks/kibo", "Larger shadcn parts such as Gantt charts and editors. Little recent change"],
+        ["hunvreus/basecoat", "The shadcn look without React"],
+        ["saadeghi/daisyui", "Tailwind class names for whole components, any framework"],
+        ["bergside/flowbite", "Tailwind parts with plain JavaScript"],
+        ["Chainlift/liftkit", "Spacing and type set by proportion"],
+        ["ekmas/neobrutalism-components", "Thick borders and flat colour"],
+        ["kevintngo/looseleaf", "shadcn parts in a hand-drawn style"]
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Landing page blocks",
+      "when": "You need a hero, prices, features and a footer.",
+      "lead": "nolly-studio/cult-ui",
+      "why": "Its former paid parts became free on 30 September 2026, so the free set now has work that people used to pay for.",
+      "items": [
+        ["nolly-studio/cult-ui", "Animated parts for design engineers, including the former Cult Pro components"],
+        ["magicuidesign/magicui", "Animated sections and effects. The templates are paid"],
+        ["launch-ui/launch-ui", "A calm landing page set. More blocks are paid"],
+        ["tailark/blocks", "Clean marketing blocks. More blocks are paid"],
+        ["markmead/hyperui", "Plain Tailwind HTML you can paste anywhere"],
+        ["ui-layouts/uilayouts", "Layouts and effects with good variety"],
+        ["kokonut-labs/kokonutui", "Marketing and AI parts for shadcn projects"],
+        ["educlopez/smoothui", "Small interactions with careful motion"],
+        ["anelkabag/bag-ui", "A shadcn registry of page parts"],
+        ["crafter-station/elements", "Blocks that work end to end: sign-in, payments, AI and logos"],
+        ["TailGrids/tailgrids", "Tailwind blocks for React"],
+        ["beste-co/beste-ui", "Page blocks through the shadcn command"]
+      ]
+    },
+    {
+      "id": "motion",
+      "name": "Motion, shaders and 3D",
+      "when": "Something should move, and the page should stay fast.",
+      "lead": "motiondivision/motion",
+      "why": "Springs, layout and exit animation in one maintained library. For rankings, see awesome-motion-design-agent-skills.",
+      "items": [
+        ["motiondivision/motion", "The main animation library for React"],
+        ["ibelick/motion-primitives", "Ready-made motion parts built on Motion"],
+        ["greensock/GSAP", "Scroll scenes and timelines. Free to use under its own terms, so read them"],
+        ["darkroomengineering/lenis", "Smooth scrolling"],
+        ["paper-design/shaders", "Light shader backgrounds with no dependencies"],
+        ["shader-effects-inc/shaders", "Shader effects as components"],
+        ["pmndrs/react-three-fiber", "Three.js written as React components"],
+        ["pmndrs/drei", "Helpers for React Three Fiber"],
+        ["MengTo/threeui", "3D interface parts to study and adapt"],
+        ["barvian/number-flow", "Numbers that roll to their new value"],
+        ["shuding/cobe", "A small WebGL globe"],
+        ["itshover/itshover", "Icons that move on hover"],
+        ["fand/vfx-js", "WebGL effects on ordinary images and text"],
+        ["DavidHDev/react-bits", "A very large set of animated parts. Not for kits or templates you sell"],
+        ["DavidHDev/canvas-ui", "Canvas and WebGL parts. Not for kits or templates you sell"],
+        ["imskyleen/animate-ui", "Animated shadcn parts. Not for kits or templates you sell"]
+      ]
+    },
+    {
+      "id": "agent",
+      "name": "AI chat and agent screens",
+      "when": "People watch an AI work, check its sources and approve what it does.",
+      "lead": "assistant-ui/assistant-ui",
+      "why": "Chat, tool calls and approvals in one maintained library that works with several back ends.",
+      "items": [
+        ["assistant-ui/assistant-ui", "Chat building blocks with tool calls and inline approvals"],
+        ["vercel/ai", "AI SDK: streaming, tools and chat state. No styled parts"],
+        ["vercel/ai-elements", "shadcn parts made for the AI SDK: messages, tools, sources, reasoning"],
+        ["flohoeller/affectui", "Free half of affectUI: agent plans, tools and approvals. The larger set is paid"],
+        ["BoardUI/boardui", "A React design system for agent interfaces"],
+        ["ibelick/prompt-kit", "Prompt box, messages and streaming text"],
+        ["elevenlabs/ui", "Voice screens: waveforms, orbs and conversations"],
+        ["evilmartians/agent-prism", "Shows what an agent did, from its trace"],
+        ["vercel/streamdown", "Markdown that stays intact while it streams"],
+        ["richardgill/llm-ui", "Smooth output for text, code and custom blocks from a model"],
+        ["lobehub/lobe-ui", "The parts behind LobeChat"],
+        ["nazmijavier/uistacks", "Free half of UI Stacks. The larger set is paid"],
+        ["ds-spec/detent-ui", "Prompt boxes, blocks and templates for AI products"],
+        ["cacheplane/threadplane", "Chat with threads that survive a restart"],
+        ["deeplethe/solid-glass", "A tactile glass look for AI apps"],
+        ["Halaska-Studio/ui", "An AI product kit in a single file"],
+        ["joshkim456/visi", "An expressive face for an agent"],
+        ["kasturibuilds/generative-loaders", "Loading states for generated screens"],
+        ["OvidijusParsiunas/deep-chat", "One chat component for any site"]
+      ]
+    },
+    {
+      "id": "genui",
+      "name": "Screens an agent builds or operates",
+      "when": "An agent should draw an interface, or use yours.",
+      "lead": "CopilotKit/CopilotKit",
+      "why": "The most complete open stack for agents inside an existing product, with a pause that waits for a person.",
+      "items": [
+        ["CopilotKit/CopilotKit", "Agents inside your React app, with shared state and human approval"],
+        ["ag-ui-protocol/ag-ui", "The protocol between an agent and a screen"],
+        ["a2ui-project/a2ui", "Agents send a layout as data and your app draws it with its own parts"],
+        ["thesysdev/openui", "An open format and renderer for generated interfaces"],
+        ["vercel-labs/json-render", "Generated screens limited to the parts you allow"],
+        ["CopilotKit/OpenIntelligentUI", "Generated interfaces inside an answer"],
+        ["modelcontextprotocol/ext-apps", "The official standard for apps inside AI chats (MCP Apps)"],
+        ["mcp-use/mcp-use", "A framework for MCP servers and apps"],
+        ["alpic-ai/skybridge", "TypeScript framework for MCP Apps and ChatGPT apps"],
+        ["shadcn-labs/mcpcn", "shadcn parts for apps inside ChatGPT and Claude"],
+        ["BuilderIO/agent-native", "Apps made to be used by people and agents"],
+        ["GoogleChromeLabs/webmcp-tools", "Chrome's tools and demos for WebMCP, where a page offers actions to an agent"],
+        ["agentcathq/webmcp-react", "React hooks for WebMCP"],
+        ["nekuda-ai/webmcp-kit", "A coding agent plugin that adds WebMCP to a site"]
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Charts and tables",
+      "when": "Numbers have to be read and compared.",
+      "lead": "recharts/recharts",
+      "why": "The base of shadcn charts, widely known, and enough for most dashboards.",
+      "items": [
+        ["recharts/recharts", "General React charts"],
+        ["TanStack/table", "Table logic without a look: sorting, grouping and filters"],
+        ["sadmann7/tablecn", "A complete shadcn data table with server filters"],
+        ["openstatusHQ/data-table-filters", "Fast filters for large tables and logs"],
+        ["bklit/bklit-ui", "Good-looking charts through the shadcn command"],
+        ["petyosi/react-virtuoso", "Lists with thousands of rows"],
+        ["f5/unovis", "Charts for React, Angular, Svelte and Vue"],
+        ["perspective-dev/perspective", "Very large and live data"],
+        ["benjitaylor/liveline", "One live line chart, done well"],
+        ["doddiskula/gauge-ui", "Gauges in SVG"],
+        ["tremorlabs/tremor", "Dashboard parts. Little recent change"]
+      ]
+    },
+    {
+      "id": "starters",
+      "name": "Starters and boilerplates",
+      "when": "You want sign-in, data and payments running on day one.",
+      "lead": "ixartz/SaaS-Boilerplate",
+      "why": "Sign-in, teams, roles, database and tests in one Next.js project that is still maintained.",
+      "items": [
+        ["ixartz/SaaS-Boilerplate", "Next.js, Tailwind and shadcn/ui with teams and roles"],
+        ["wasp-lang/open-saas", "Free SaaS starter with sign-in, payments and an admin area, on Wasp"],
+        ["vercel/chatbot", "Vercel's full AI chat app. Start here for a chat product"],
+        ["AmanVarshney01/create-better-t-stack", "Choose each layer and get a typed project"],
+        ["LubomirGeorgiev/cloudflare-workers-nextjs-saas-template", "Next.js SaaS on Cloudflare Workers"],
+        ["FlareStarter/flarestarter", "TanStack Start SaaS on Cloudflare"],
+        ["velobase/ai-saas-kit", "Usage and billing for an AI product"],
+        ["imbhargav5/nextbase-nextjs-supabase-starter", "Next.js with Supabase"],
+        ["makerkit/nextjs-saas-starter-kit-lite", "Free, smaller version of the paid Makerkit"],
+        ["ixartz/Next-js-Boilerplate", "Next.js with testing and checks set up"],
+        ["Blazity/next-enterprise", "Next.js for larger teams"],
+        ["kriasoft/react-starter-kit", "Multi-tenant React on Bun and tRPC"],
+        ["epicweb-dev/epic-stack", "Opinionated full-stack app with strong tests"],
+        ["saasyland/saasyland.com", "TanStack Start with sign-in and a database"],
+        ["darkroomengineering/satus", "A studio's starter for animated, content-led sites"],
+        ["vercel/next-forge", "Large monorepo starter. Little recent change"],
+        ["nextjs/saas-starter", "Small example with Stripe. Little recent change"],
+        ["t3-oss/create-t3-app", "Typed Next.js starter. Little recent change"]
+      ]
+    },
+    {
+      "id": "dashboards",
+      "name": "Dashboards and admin",
+      "when": "You are building the signed-in side.",
+      "lead": "Kiranism/next-shadcn-dashboard-starter",
+      "why": "Real tables, forms and sign-in in place, so there is less to undo.",
+      "items": [
+        ["Kiranism/next-shadcn-dashboard-starter", "Next.js admin with tables, forms and sign-in"],
+        ["satnaing/shadcn-admin", "Clean Vite admin with many pages"],
+        ["arhamkhnz/next-shadcn-admin-dashboard", "Next.js admin with several layouts"],
+        ["TailAdmin/free-nextjs-admin-dashboard", "Free half of TailAdmin"],
+        ["shadcnstore/shadcn-dashboard-landing-template", "Admin and landing page together"],
+        ["ln-dev7/circle", "A project board in the style of Linear"],
+        ["nellavio/nellavio", "Next.js admin with roles and languages"],
+        ["zerostaticthemes/square-ui", "Whole app layouts. Has its own licence, so read it"]
+      ]
+    },
+    {
+      "id": "parts",
+      "name": "Single parts done well",
+      "when": "You need one thing and want the best version of it.",
+      "items": [
+        ["emilkowalski/sonner", "Toasts"],
+        ["dip/cmdk", "Command menu"],
+        ["guilhermerodz/input-otp", "One-time code input"],
+        ["clauderic/dnd-kit", "Drag and drop"],
+        ["pacocoursey/next-themes", "Dark mode without a flash"],
+        ["resend/react-email", "Emails written in React"],
+        ["arikchakma/maily.to", "An email editor for your users"],
+        ["udecode/plate", "Rich text editor with AI and shadcn/ui"],
+        ["better-auth-ui/better-auth-ui", "Sign-in screens for Better Auth"],
+        ["shadcn-labs/form-builder", "Builds shadcn forms"],
+        ["shadcn-labs/pdfcn", "PDF documents from components"],
+        ["Remocn/remocn", "Video scenes for Remotion"],
+        ["shadcn-labs/snapcn", "Product demo videos for Remotion"],
+        ["evilrabbit/lifeline", "A timeline"],
+        ["shikijs/shiki", "Code highlighting"],
+        ["vercel/satori", "Share images from HTML and CSS"],
+        ["lucide-icons/lucide", "Icons, the shadcn default"],
+        ["tabler/tabler-icons", "A very large outline icon set"],
+        ["phosphor-icons/react", "Icons in six weights"]
+      ]
+    },
+    {
+      "id": "tooling",
+      "name": "Themes, checks and taste",
+      "when": "A coding agent builds the page and it should still look like yours.",
+      "lead": "google-labs-code/design.md",
+      "why": "One file that tells any coding agent what your design is.",
+      "items": [
+        ["google-labs-code/design.md", "A file format for colours, type and rules that agents read"],
+        ["shadcn-ui/lint", "Checks Tailwind code against your design rules"],
+        ["jnsahaj/tweakcn", "Visual theme editor for shadcn/ui"],
+        ["mehdibha/dotUI", "Build a design system and hand it to an agent"],
+        ["marvkr/better-design", "Design guidance over MCP, with a registry"],
+        ["pbakaus/impeccable", "Finds generic AI design habits and fixes them"],
+        ["emilkowalski/skills", "Motion and interface craft for agents"],
+        ["vercel-labs/agent-skills", "Vercel's interface guidelines as skills"],
+        ["anthropics/skills", "Anthropic's skills, including frontend design. Licences differ by skill"],
+        ["birobirobiro/awesome-shadcn-ui", "The long list, when this one is too short"]
+      ]
+    }
+  ],
+  "stopped": [
+    ["tambo-ai/tambo", "Generative UI for React"],
+    ["assistant-ui/tool-ui", "Parts for tool results"],
+    ["vercel/commerce", "Next.js shop template"]
+  ],
+  "readByHand": {
+    "ariakit/ariakit": {
+      "use": "read-first",
+      "licence": "MIT for packages, other terms elsewhere",
+      "from": "README, License section"
+    },
+    "petyosi/react-virtuoso": {
+      "use": "sell",
+      "licence": "MIT",
+      "from": "README, License section"
+    },
+    "greensock/GSAP": {
+      "use": "read-first",
+      "licence": "GSAP standard licence",
+      "from": "gsap.com/standard-license"
+    },
+    "zerostaticthemes/square-ui": {
+      "use": "read-first",
+      "licence": "ln-dev UI License",
+      "from": "LICENSE file, custom text"
+    },
+    "anthropics/skills": {
+      "use": "read-first",
+      "licence": "differs by skill",
+      "from": "no licence file at the root"
+    },
+    "vercel-labs/agent-skills": {
+      "use": "read-first",
+      "licence": "no licence file at the root",
+      "from": "README has a License section"
+    },
+    "lucide-icons/lucide": {
+      "use": "sell",
+      "licence": "ISC, some icons MIT",
+      "from": "licence file"
+    },
+    "udecode/plate": {
+      "use": "sell",
+      "licence": "MIT, some packages differ",
+      "from": "licence file"
+    },
+    "modelcontextprotocol/ext-apps": {
+      "use": "sell",
+      "licence": "Apache-2.0 and MIT",
+      "from": "licence file"
+    }
+  }
+}

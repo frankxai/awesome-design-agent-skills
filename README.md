@@ -58,6 +58,10 @@ Every agentic design skill on GitHub, live-verified per harness: **[registry/](.
 
 The headline finding: the three biggest **this-repo** design skills (ui-ux-pro-max, taste-skill, impeccable) are harness-agnostic SKILL.md packs — quality now follows the installed pack, not the harness. Parent-pack star counts (e.g. `frontend-design` inside `anthropics/skills`) are labeled in the registry and **never** used for scale or rank. See [star-count honesty](./registry/README.md#star-count-honesty).
 
+## Free interface parts
+
+**[159 free component sets, blocks and starters, with the licence read](./parts/README.md)**. Find a starting point for your job, and see which projects may go inside something you sell. Coding agents read [`parts.json`](./parts/parts.json).
+
 ## Knowledge layer
 
 - **[How elite web teams actually work](./docs/how-elite-web-teams-work.md)** — the sourced 10-phase studio SOP, Awwwards' real 40/30/20/10 rubric, 15 anti-generic principles, and a slop-vs-craft voice guide.
