@@ -282,6 +282,6 @@ Archived by their owners. The code still works, nobody maintains it.
 
 ## Keep it current
 
-`node parts/build.mjs` reads every licence file again and rewrites this page. It stops when a project has been archived. It also stops when the terms of a project we read by hand have changed, so an old decision never gets a new date, and when a project has a second licence file that nobody has read. GSAP keeps its terms on its own website, which the script does not read. Add a project in [`picks.json`](./picks.json) with one line on what it is good for.
+`node parts/build.mjs` reads every licence file again and rewrites this page. It stops when a project has been archived. It also stops when the README or a licence file of a project we read by hand has changed, so an old decision never gets a new date, and when a project has a second licence file that nobody has read. GSAP keeps its terms on its own website, which the script does not read. Add a project in [`picks.json`](./picks.json) with one line on what it is good for.
 
 This is a reading of public licence files and no legal advice. We read the licence at the root of each project. Where that was not enough, we also read the README or the other licence files, and `parts.json` says so. Single folders, fonts and pictures can have other terms, and licences change, so check before you ship.

@@ -268,49 +268,49 @@
       "licence": "MIT for packages, other terms elsewhere",
       "from": "README, License section",
       "readOn": "2026-12-30",
-      "terms": "f896dbb997f77d41"
+      "terms": "69f4739498445728"
     },
     "petyosi/react-virtuoso": {
       "use": "sell",
       "licence": "MIT",
       "from": "README, License section",
       "readOn": "2026-12-30",
-      "terms": "b687403e28354d9d"
+      "terms": "31aa06dcf0ffc365"
     },
     "greensock/GSAP": {
       "use": "read-first",
       "licence": "GSAP standard licence",
       "from": "gsap.com/standard-license",
       "readOn": "2026-12-30",
-      "terms": "f1bf6a5dd5d33f20"
+      "terms": "7f7cecea5952cd33"
     },
     "zerostaticthemes/square-ui": {
       "use": "read-first",
       "licence": "ln-dev UI License",
       "from": "LICENSE file, custom text",
       "readOn": "2026-12-30",
-      "terms": "ca7ee39f00a3b972"
+      "terms": "fc0cc9d7c0f601d7"
     },
     "anthropics/skills": {
       "use": "read-first",
       "licence": "differs by skill",
       "from": "no licence file at the root",
       "readOn": "2026-12-30",
-      "terms": "01a3de942e66a8ed"
+      "terms": "6852889571395a8a"
     },
     "vercel-labs/agent-skills": {
       "use": "read-first",
       "licence": "no licence file at the root",
       "from": "README has a License section",
       "readOn": "2026-12-30",
-      "terms": "a688da5d4dbdc2cb"
+      "terms": "c420063b8f5daa88"
     },
     "lucide-icons/lucide": {
       "use": "sell",
       "licence": "ISC, some icons MIT",
       "from": "licence file",
       "readOn": "2026-12-30",
-      "terms": "b5d372226a1234f9"
+      "terms": "f95e8f343216ee37"
     },
     "udecode/plate": {
       "use": "sell",
@@ -318,14 +318,14 @@
       "except": "its commercial Pro and Business parts",
       "from": "licence file and README",
       "readOn": "2026-12-30",
-      "terms": "b09b8dd44745fd20"
+      "terms": "45b53e0e8f71de4d"
     },
     "modelcontextprotocol/ext-apps": {
       "use": "sell",
       "licence": "Apache-2.0 and MIT",
       "from": "licence file",
       "readOn": "2026-12-30",
-      "terms": "4614fa46fe4ce02e"
+      "terms": "a8b5912cb9389150"
     },
     "bklit/bklit-ui": {
       "use": "sell",
@@ -333,7 +333,7 @@
       "except": "Bklit Studio (`packages/studio`)",
       "from": "licence files and README",
       "readOn": "2026-12-30",
-      "terms": "6f86f8e740b4769b"
+      "terms": "72bbfe5152a6419a"
     },
     "saasyland/saasyland.com": {
       "use": "sell",
@@ -341,28 +341,28 @@
       "except": "its texts, artwork and logos",
       "from": "licence file and README",
       "readOn": "2026-12-30",
-      "terms": "dc7a2c061633f7c5"
+      "terms": "3cbe6f204e1046e3"
     },
     "MengTo/threeui": {
       "use": "sell",
       "licence": "MIT, bundled fonts OFL-1.1",
       "from": "licence files and README",
       "readOn": "2026-12-30",
-      "terms": "33fb26f54950cea4"
+      "terms": "1416a383edada617"
     },
     "bergside/flowbite": {
       "use": "sell",
       "licence": "MIT",
       "from": "licence files and README",
       "readOn": "2026-12-30",
-      "terms": "f7f360ba14ae7abf"
+      "terms": "5665b80007aeb9a5"
     },
     "Remocn/remocn": {
       "use": "sell",
       "licence": "MIT, Remotion has its own licence",
       "from": "licence file and README",
       "readOn": "2026-12-30",
-      "terms": "63d4fd2de459a57b"
+      "terms": "217cfae98a9156d9"
     }
   }
 }

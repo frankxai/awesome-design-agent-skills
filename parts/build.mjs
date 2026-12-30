@@ -38,35 +38,15 @@ export function readLicence(text) {
   return { use: "read-first", licence: "own terms" };
 }
 
-// The parts of a README that speak about terms: every licence section, and every other line that names terms.
-// Headings can be "## License", "License" with a line under it, or <h2>License</h2>.
-export function readmeTerms(readme) {
-  const TERMS = /licen[sc]|commercial|open[- ]source|source[- ]available|proprietary|terms of (use|service)|\b(mit|apache|a?gpl|lgpl|mpl|bsd|isc|cc0|cc-by)\b/i;
-  const lines = (readme || "").split(/\r?\n/);
-  const level = (l, next) => {
-    if (/^ {0,3}#{1,6}(\s|$)/.test(l)) return l.trim().match(/^#+/)[0].length;
-    if (/<h[1-6][\s>]/i.test(l)) return Number(l.match(/<h([1-6])/i)[1]);
-    if (l.trim() && /^ {0,3}=+\s*$/.test(next || "")) return 1;
-    if (l.trim() && /^ {0,3}-{2,}\s*$/.test(next || "")) return 2;
-    return 0;
-  };
-  let inside = 0;
-  return lines.filter((l, n) => {
-    const names = TERMS.test(l), h = level(l, lines[n + 1]);
-    if (h && names && !inside) inside = h;
-    else if (h && inside && h <= inside) inside = names ? h : 0;
-    return inside || names;
-  }).join("\n");
-}
-
-// Licence files at the root next to the one the script reads, such as LICENSE-STUDIO.md, as "name version".
+// Files with terms at the root next to the one the script reads, such as LICENSE-STUDIO.md or COPYRIGHT, as "name version".
 export function otherLicences(entries, read) {
-  return (entries || []).filter((e) => e.type === "blob" && /licen[sc]e|copying/i.test(e.name) && e.name !== read).map((e) => e.name + " " + e.oid).sort();
+  return (entries || []).filter((e) => e.type === "blob" && /licen[sc]|copying|copyright|legal|terms|eula/i.test(e.name) && e.name !== read).map((e) => e.name + " " + e.oid).sort();
 }
 
-// Fingerprint of what was read by hand: the licence file, the README's words about terms, and any other licence files.
+// Fingerprint of what was read by hand: the licence file, the whole README, and any other files with terms.
+// Any README edit asks for a new reading. Picking out only the lines about terms kept missing some.
 export function termsPrint(licence, readme, others = []) {
-  const flat = [licence || "", readmeTerms(readme), ...others].map((t) => t.replace(/\s+/g, " ").trim()).join("\n--\n");
+  const flat = [licence || "", readme || "", ...others].map((t) => t.replace(/\s+/g, " ").trim()).join("\n--\n");
   return createHash("sha256").update(flat).digest("hex").slice(0, 16);
 }
 
@@ -112,20 +92,15 @@ function selfTest() {
   const noNote = picks.jobs.flatMap((j) => j.items).filter((i) => !i[1]).map((i) => i[0]);
   const plate = { readOn: "2026-12-30", terms: termsPrint(mit, "# Plate\n## License\nMIT\n## Credits\nA") };
   const checks = [
-    ["same terms pass", termsChanged("a/b", plate, mit, "# Plate\nnew intro\n## License\nMIT\n## Credits\nB") === null],
+    ["same terms pass", termsChanged("a/b", plate, mit, "# Plate\n\n## License\n  MIT\n## Credits\r\nA") === null],
     ["a changed licence file stops the run", termsChanged("a/b", plate, "Commons Clause " + mit, "## License\nMIT") !== null],
     ["a changed README licence section stops the run", termsChanged("a/b", plate, mit, "## License\nCommercial") !== null],
     ["a changed second licence section stops the run", termsPrint("", "## License\nMIT\n## Commercial License\nAllowed") !== termsPrint("", "## License\nMIT\n## Commercial License\nForbidden")],
-    ["a changed later licence section stops the run", termsPrint("", "## License\nMIT\n## Credits\nA\n## Pro licence\nAllowed") !== termsPrint("", "## License\nMIT\n## Credits\nA\n## Pro licence\nForbidden")],
-    ["a changed licence line outside a section stops the run", termsPrint("", "Free for commercial use\n## Use\nA") !== termsPrint("", "Not for commercial use\n## Use\nA")],
-    ["terms without the word licence stop the run", termsPrint("", "All skills are open source") !== termsPrint("", "Some skills are source-available")],
-    ["an underlined licence heading is a section", termsPrint("", "License\n-------\nFree for all\n\nCredits\n-------\nA") !== termsPrint("", "License\n-------\nAsk us first\n\nCredits\n-------\nA")],
-    ["an HTML licence heading is a section", termsPrint("", "<h2>License</h2>\nFree for all\n<h2>Credits</h2>\nA") !== termsPrint("", "<h2>License</h2>\nAsk us first\n<h2>Credits</h2>\nA")],
-    ["text after an underlined or HTML licence section is left out", termsPrint("", "License\n---\nx\n\nCredits\n---\nA\n<h2>License</h2>\ny\n<h2>Team</h2>\nB") === termsPrint("", "License\n---\nx\n\nCredits\n---\nC\n<h2>License</h2>\ny\n<h2>Team</h2>\nD")],
+    ["a changed line after a licence sentence stops the run", termsPrint("", "## Usage\nLicensed for use in\nall products.") !== termsPrint("", "## Usage\nLicensed for use in\nnonprofit products only.")],
+    ["LICENSING, COPYRIGHT and TERMS files count", ["LICENSING.md", "COPYRIGHT", "COPYING.LESSER", "TERMS.md", "LICENCE-PRO"].every((name) => otherLicences([{ name, type: "blob", oid: "1" }], "LICENSE").length === 1)],
     ["a second licence file that nobody read stops the run", termsChanged("a/b", undefined, mit, "", otherLicences([{ name: "LICENSE", type: "blob", oid: "1" }, { name: "LICENSE-STUDIO.md", type: "blob", oid: "2" }], "LICENSE")) !== null],
     ["one licence file passes", termsChanged("a/b", undefined, mit, "", otherLicences([{ name: "LICENSE", type: "blob", oid: "1" }, { name: "src", type: "tree", oid: "3" }], "LICENSE")) === null],
     ["a changed second licence file stops the run", termsPrint(mit, "", ["LICENSE-STUDIO.md 2"]) !== termsPrint(mit, "", ["LICENSE-STUDIO.md 3"])],
-    ["other README edits do not stop the run", termsPrint("", "Hi\n## License\nMIT\n### Files\nx\n## Credits\nA") === termsPrint("", "Hello\n## License\nMIT\n### Files\nx\n## Credits\nB")],
     ["a new licence file stops the run", termsChanged("a/b", { terms: termsPrint("", "") }, mit, "") !== null],
     ["a decision without a record stops the run", termsChanged("a/b", {}, mit, "") !== null],
     ["every hand-read project is listed", Object.keys(picks.readByHand).every((r) => all.includes(r) || picks.stopped.some((p) => p[0] === r))],
@@ -202,7 +177,7 @@ async function main() {
     "- [Tailwind Plus is closed to new customers](https://tailwindcss.com/blog/tailwind-is-joining-shopify) since Tailwind Labs joined Shopify on 9 September. Tailwind CSS stays free.",
     "- [Cult Pro stopped selling on 30 September](https://pro.cult-ui.com) and made its 58 paid components free.",
     "- shadcn/ui moved its default base from Radix to [Base UI](https://ui.shadcn.com/docs/changelog/2026-07-base-ui-default) in July.", "",
-    "## Keep it current", "", "`node parts/build.mjs` reads every licence file again and rewrites this page. It stops when a project has been archived. It also stops when the terms of a project we read by hand have changed, so an old decision never gets a new date, and when a project has a second licence file that nobody has read. GSAP keeps its terms on its own website, which the script does not read. Add a project in [`picks.json`](./picks.json) with one line on what it is good for.", "",
+    "## Keep it current", "", "`node parts/build.mjs` reads every licence file again and rewrites this page. It stops when a project has been archived. It also stops when the README or a licence file of a project we read by hand has changed, so an old decision never gets a new date, and when a project has a second licence file that nobody has read. GSAP keeps its terms on its own website, which the script does not read. Add a project in [`picks.json`](./picks.json) with one line on what it is good for.", "",
     "This is a reading of public licence files and no legal advice. We read the licence at the root of each project. Where that was not enough, we also read the README or the other licence files, and `parts.json` says so. Single folders, fonts and pictures can have other terms, and licences change, so check before you ship.", "",
   ].join("\n");
   writeFileSync(join(here, "README.md"), md);

@@ -177,7 +177,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 38297,
+     "stars": 38298,
      "lastChange": "2026-12-30",
      "commit": "80022d1ce",
      "archived": false
@@ -189,7 +189,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 31504,
+     "stars": 31505,
      "lastChange": "2026-12-30",
      "commit": "9c243eddd",
      "archived": false
@@ -678,7 +678,7 @@
      "licence": "MIT, bundled fonts OFL-1.1",
      "readFrom": "licence files and README",
      "readByHandOn": "2026-12-30",
-     "stars": 7961,
+     "stars": 7962,
      "lastChange": "2026-09-01",
      "commit": "68802d542",
      "archived": false
@@ -762,7 +762,7 @@
      "use": "no-resale",
      "licence": "MIT + Commons Clause",
      "readFrom": "licence file",
-     "stars": 5698,
+     "stars": 5699,
      "lastChange": "2026-12-21",
      "commit": "43ac1f4d3",
      "archived": false
@@ -1056,7 +1056,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 28634,
+     "stars": 28635,
      "lastChange": "2026-12-28",
      "commit": "bc6ce3200",
      "archived": false
@@ -1759,7 +1759,7 @@
      "except": "its commercial Pro and Business parts",
      "readFrom": "licence file and README",
      "readByHandOn": "2026-12-30",
-     "stars": 16751,
+     "stars": 16750,
      "lastChange": "2026-12-30",
      "commit": "fdfa5a00e",
      "archived": false
@@ -1974,7 +1974,7 @@
      "use": "sell",
      "licence": "Apache-2.0",
      "readFrom": "licence file",
-     "stars": 133500,
+     "stars": 133509,
      "lastChange": "2026-12-29",
      "commit": "98b3a9d30",
      "archived": false
@@ -1986,7 +1986,7 @@
      "use": "sell",
      "licence": "MIT",
      "readFrom": "licence file",
-     "stars": 69322,
+     "stars": 69324,
      "lastChange": "2026-12-26",
      "commit": "3ee2f065b",
      "archived": false
@@ -2012,7 +2012,7 @@
      "licence": "differs by skill",
      "readFrom": "no licence file at the root",
      "readByHandOn": "2026-12-30",
-     "stars": 213650,
+     "stars": 213652,
      "lastChange": "2026-12-22",
      "commit": "719bc4d77",
      "archived": false
@@ -2061,7 +2061,7 @@
    "use": "sell",
    "licence": "MIT",
    "readFrom": "licence file",
-   "stars": 14297,
+   "stars": 14298,
    "lastChange": "2026-10-19",
    "commit": "f7521d57d",
    "archived": true
