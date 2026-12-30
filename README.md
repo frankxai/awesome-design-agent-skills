@@ -8,6 +8,8 @@
 [![Link Check](https://github.com/frankxai/awesome-design-agent-skills/actions/workflows/link-checker.yml/badge.svg)](https://github.com/frankxai/awesome-design-agent-skills/actions/workflows/link-checker.yml)
 **Ranked design skills for coding agents: generation, polish, brand systems, and audits.**
 
+**[See the five frontend design skills we rank highest, with install commands](./rankings/best-frontend-design-skills.md)**
+
 </div>
 
 ---
@@ -31,9 +33,13 @@ Safety and the 5–7 doctrine: [awesome-hermes-agent-skills](https://github.com/
 
 <!-- door:start -->
 
-> **Should design be the first evaluated pack?** This list stays free. We are testing a paid tier of skills that arrive with their eval suite and the run output, so you can see where each one fails before you install it. If you would pay for design skills delivered that way, [join the list and say which skill should go first](https://www.frankx.ai/waitlist?intent=design-agent-skills&utm_source=github&utm_medium=readme&utm_campaign=awesome-design-agent-skills). Two steps, every question skippable. No price is set and nothing is for sale yet.
+> **Should design be the first tested pack?** This list stays free. We are also preparing paid skills that arrive with their tests and the results, so you can see where each one fails before you install it. No price is set and nothing is for sale yet. [Get an email when the first pack opens](https://www.frankx.ai/waitlist?source=awesome-design-agent-skills&intent=design-agent-skills&utm_source=github&utm_medium=readme&utm_campaign=awesome-design-agent-skills), and say which skill should be tested first in the [open thread](https://github.com/frankxai/claude-skills-library/discussions/130). The email list is the FrankX launch list, so you will hear about other launches too.
 
 <!-- door:end -->
+
+<!-- starter-kit:start
+Empty on purpose. The free starter kit goes here once its licence is approved. Do not link it before that.
+starter-kit:end -->
 
 ## Start with the ranked stack
 
