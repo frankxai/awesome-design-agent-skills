@@ -282,21 +282,21 @@
       "licence": "GSAP standard licence",
       "from": "gsap.com/standard-license",
       "readOn": "2026-12-30",
-      "terms": "d77d638728d4d2a1"
+      "terms": "f1bf6a5dd5d33f20"
     },
     "zerostaticthemes/square-ui": {
       "use": "read-first",
       "licence": "ln-dev UI License",
       "from": "LICENSE file, custom text",
       "readOn": "2026-12-30",
-      "terms": "d51d66e494779f47"
+      "terms": "ca7ee39f00a3b972"
     },
     "anthropics/skills": {
       "use": "read-first",
       "licence": "differs by skill",
       "from": "no licence file at the root",
       "readOn": "2026-12-30",
-      "terms": "0e7d07ee6ebef2a8"
+      "terms": "01a3de942e66a8ed"
     },
     "vercel-labs/agent-skills": {
       "use": "read-first",
@@ -310,21 +310,59 @@
       "licence": "ISC, some icons MIT",
       "from": "licence file",
       "readOn": "2026-12-30",
-      "terms": "2ceca59f710ccbf2"
+      "terms": "b5d372226a1234f9"
     },
     "udecode/plate": {
       "use": "sell",
-      "licence": "MIT, Pro templates and modules are commercial",
-      "from": "licence file and README, License section",
+      "licence": "MIT, some parts commercial",
+      "except": "its commercial Pro and Business parts",
+      "from": "licence file and README",
       "readOn": "2026-12-30",
-      "terms": "3cf2177a9785b3c0"
+      "terms": "b09b8dd44745fd20"
     },
     "modelcontextprotocol/ext-apps": {
       "use": "sell",
       "licence": "Apache-2.0 and MIT",
       "from": "licence file",
       "readOn": "2026-12-30",
-      "terms": "d004e361e9db2a97"
+      "terms": "4614fa46fe4ce02e"
+    },
+    "bklit/bklit-ui": {
+      "use": "sell",
+      "licence": "MIT, Studio is proprietary",
+      "except": "Bklit Studio (`packages/studio`)",
+      "from": "licence files and README",
+      "readOn": "2026-12-30",
+      "terms": "6f86f8e740b4769b"
+    },
+    "saasyland/saasyland.com": {
+      "use": "sell",
+      "licence": "MIT for the code",
+      "except": "its texts, artwork and logos",
+      "from": "licence file and README",
+      "readOn": "2026-12-30",
+      "terms": "dc7a2c061633f7c5"
+    },
+    "MengTo/threeui": {
+      "use": "sell",
+      "licence": "MIT, bundled fonts OFL-1.1",
+      "from": "licence files and README",
+      "readOn": "2026-12-30",
+      "terms": "33fb26f54950cea4"
+    },
+    "bergside/flowbite": {
+      "use": "sell",
+      "licence": "MIT",
+      "from": "licence files and README",
+      "readOn": "2026-12-30",
+      "terms": "f7f360ba14ae7abf"
+    },
+    "Remocn/remocn": {
+      "use": "sell",
+      "licence": "MIT, Remotion has its own licence",
+      "from": "licence file and README",
+      "readOn": "2026-12-30",
+      "terms": "63d4fd2de459a57b"
     }
   }
 }
